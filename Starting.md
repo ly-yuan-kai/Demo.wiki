@@ -21,7 +21,7 @@
 
 之後再將不需要的檔案移除，例如`App.js`, `App.css`, `App.test.js`, `logo.svg`
 
-在此Demo中新增`Demo.js`, `Form.js`, `Home.js`, `Main.js`
+在此Demo中新增`Clock.js`, `Demo.js`, `Form.js`, `Home.js`, `Main.js`
 
 結果如下
 
