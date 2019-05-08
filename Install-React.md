@@ -4,7 +4,7 @@ First of all, we need to install nodejs and npm.
 
 cd into project directory and install relative library package.
 
-    $ cd (path)/goinfo-frontend
+    $ cd (path)/demo
     $ npm install
     $ npm ci
 
