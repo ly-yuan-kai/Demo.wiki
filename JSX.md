@@ -15,3 +15,20 @@ for example:
 class 和 for 由於為 JavaScript 保留關鍵字用法，因此在 JSX 中使用 className 和 htmlFor 替代。
 
     const tag4 = <div className="test"></div>
+
+在標籤內使用變數時需用`{}`包起來。
+
+    // Home.js
+    const message = "Hello World!!"
+
+    const h1Tag = <h1>{message}</h1>
+
+    class Home extends Component {
+      render() {
+        return(
+          <>
+            {h1Tag}
+          </>
+        )
+      }
+    }
